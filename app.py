@@ -43,11 +43,10 @@ _USER_VIEWS = {
 
 
 def main() -> None:
-    boot_info = _bootstrap()
+    _bootstrap()
 
     if not auth.is_authenticated():
         login.render()
-        _show_first_run_credentials(boot_info)
         return
 
     _render_sidebar()
@@ -107,18 +106,6 @@ def _go(view: str) -> None:
     st.session_state.pop("active_questionnaire", None)
     st.session_state.pop("questionnaire_read_only", None)
     st.rerun()
-
-
-def _show_first_run_credentials(boot_info: dict) -> None:
-    """Au tout premier lancement, rappelle les identifiants admin d'amorçage."""
-    if boot_info.get("created_admin"):
-        st.warning(
-            "**Premier lancement** — un compte administrateur par défaut a été "
-            f"créé :\n\n- E-mail : `{boot_info['admin_email']}`\n"
-            f"- Code : `{boot_info['admin_code']}`\n\n"
-            "Connectez-vous, puis créez les comptes réels et modifiez/supprimez "
-            "ce compte par défaut."
-        )
 
 
 # Streamlit exécute ce script à chaque interaction : on lance le routeur.
