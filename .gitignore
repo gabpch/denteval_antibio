@@ -1,0 +1,12 @@
+# Base de données SQLite locale (régénérée à partir de questionnaire.json)
+denteval.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml

@@ -1,0 +1,361 @@
+[
+  {
+    "step": "GÉNÉRALITÉS PRATICIEN",
+    "questions": [
+      {
+        "id": 1,
+        "label": "Âge du praticien (ans)",
+        "answers": [],
+        "type": "number",
+        "isMandatory": false
+      },
+      {
+        "id": 2,
+        "label": "Sexe du praticien (M/F)",
+        "answers": [
+          "M",
+          "F"
+        ],
+        "type": "select",
+        "isMandatory": false
+      }
+    ]
+  },
+  {
+    "step": "GÉNÉRALITÉS PATIENT & CONTEXTE",
+    "questions": [
+      {
+        "id": 3,
+        "label": "Type de structure",
+        "answers": [
+          "Libéral seul cabinet",
+          "Cabinet de groupe",
+          "Maison de santé pluridisciplinaire",
+          "CHR / CHU",
+          "HIA",
+          "Autre"
+        ],
+        "type": "select",
+        "isMandatory": false
+      },
+      {
+        "id": 4,
+        "label": "Service / Cabinet",
+        "answers": [],
+        "type": "text",
+        "isMandatory": false
+      },
+      {
+        "id": 5,
+        "label": "Âge du patient (ans)",
+        "answers": [],
+        "type": "number",
+        "isMandatory": false
+      },
+      {
+        "id": 6,
+        "label": "Sexe du patient",
+        "answers": [
+          "M",
+          "F"
+        ],
+        "type": "select",
+        "isMandatory": false
+      },
+      {
+        "id": 7,
+        "label": "Contexte de prescription",
+        "answers": [
+          "Urgence (non programmé)",
+          "Programmé"
+        ],
+        "type": "select",
+        "isMandatory": false
+      },
+      {
+        "id": 8,
+        "label": "Acte associé à la prescription",
+        "answers": [
+          "Extraction / avulsion",
+          "Incision / drainage d'abcès",
+          "Curetage parodontal",
+          "Détartrage",
+          "Pulpectomie / traitement endodontique",
+          "Pose d'implant",
+          "Extraction dent de sagesse",
+          "Chirurgie osseuse",
+          "Aucun acte associé",
+          "Autre acte"
+        ],
+        "type": "select",
+        "isMandatory": false
+      },
+      {
+        "id": 9,
+        "label": "Antibio-prophylaxie ?",
+        "answers": [
+          "Oui",
+          "Non"
+        ],
+        "type": "select",
+        "isMandatory": false
+      },
+      {
+        "id": 10,
+        "label": "Allergie aux pénicillines",
+        "answers": [
+          "Oui – documentée au dossier",
+          "Non – pas d'allergie connue",
+          "Non recherchée / non renseignée"
+        ],
+        "type": "select",
+        "isMandatory": false
+      }
+    ]
+  },
+  {
+    "step": "ÉVALUATION A J 1",
+    "questions": [
+      {
+        "id": 11,
+        "label": "Indication de l'antibiothérapie tracée dans le dossier",
+        "answers": [
+          "Oui",
+          "Non"
+        ],
+        "type": "select",
+        "isMandatory": false
+      },
+      {
+        "id": 12,
+        "label": "Catégorie d'infection suspectée",
+        "answers": [],
+        "type": "text",
+        "isMandatory": false
+      },
+      {
+        "id": 13,
+        "label": "Antibiotique prescrit à J1",
+        "answers": [
+          "Amoxicilline",
+          "Amoxicilline + acide clavulanique",
+          "Métronidazole",
+          "Spiramycine",
+          "Spiramycine + métronidazole",
+          "Clindamycine",
+          "Azithromycine",
+          "Clarithromycine",
+          "Josamycine",
+          "Doxycycline",
+          "Ciprofloxacine",
+          "Lévofloxacine",
+          "Pénicilline V",
+          "Pristinamycine",
+          "Roxithromycine",
+          "Autre"
+        ],
+        "type": "select",
+        "isMandatory": false
+      },
+      {
+        "id": 14,
+        "label": "Si bi-antibiothérapie : antibiotique associé",
+        "answers": [
+          "Amoxicilline",
+          "Amoxicilline + acide clavulanique",
+          "Métronidazole",
+          "Spiramycine",
+          "Spiramycine + métronidazole",
+          "Clindamycine",
+          "Azithromycine",
+          "Clarithromycine",
+          "Josamycine",
+          "Doxycycline",
+          "Ciprofloxacine",
+          "Lévofloxacine",
+          "Pénicilline V",
+          "Pristinamycine",
+          "Roxithromycine",
+          "Autre"
+        ],
+        "type": "select",
+        "isMandatory": false
+      },
+      {
+        "id": 15,
+        "label": "Caractère utile ou non (indiqué ou non) de l'antibiothérapie après évaluation diagnostique",
+        "answers": [
+          "Oui",
+          "Non",
+          "Inapplicable"
+        ],
+        "type": "select",
+        "isMandatory": false
+      },
+      {
+        "id": 16,
+        "label": "Choix des molécules antibiotiques approprié",
+        "answers": [
+          "Oui",
+          "Non",
+          "Inapplicable"
+        ],
+        "type": "select",
+        "isMandatory": false
+      }
+    ]
+  },
+  {
+    "step": "ÉVALUATION A J2 - J4",
+    "questions": [
+      {
+        "id": 17,
+        "label": "Réévaluation tracée dans le dossier",
+        "answers": [
+          "Oui, totale",
+          "Oui, partielle",
+          "Non",
+          "Inapplicable"
+        ],
+        "type": "select",
+        "isMandatory": false
+      },
+      {
+        "id": 18,
+        "label": "Modalité de réévaluation",
+        "answers": [
+          "Présentiel",
+          "Téléphonique",
+          "Inapplicable"
+        ],
+        "type": "select",
+        "isMandatory": false
+      },
+      {
+        "id": 19,
+        "label": "Catégorie d'infection à J2-J4",
+        "answers": [],
+        "type": "text",
+        "isMandatory": false
+      },
+      {
+        "id": 20,
+        "label": "Antibiotique prescrit à J2-J4",
+        "answers": [
+          "Amoxicilline",
+          "Amoxicilline + acide clavulanique",
+          "Métronidazole",
+          "Spiramycine",
+          "Spiramycine + métronidazole",
+          "Clindamycine",
+          "Azithromycine",
+          "Clarithromycine",
+          "Josamycine",
+          "Doxycycline",
+          "Ciprofloxacine",
+          "Lévofloxacine",
+          "Pénicilline V",
+          "Pristinamycine",
+          "Roxithromycine",
+          "Autre"
+        ],
+        "type": "select",
+        "isMandatory": false
+      },
+      {
+        "id": 21,
+        "label": "Si bi-antibiothérapie J2-J4 : antibiotique associé",
+        "answers": [
+          "Amoxicilline",
+          "Amoxicilline + acide clavulanique",
+          "Métronidazole",
+          "Spiramycine",
+          "Spiramycine + métronidazole",
+          "Clindamycine",
+          "Azithromycine",
+          "Clarithromycine",
+          "Josamycine",
+          "Doxycycline",
+          "Ciprofloxacine",
+          "Lévofloxacine",
+          "Pénicilline V",
+          "Pristinamycine",
+          "Roxithromycine",
+          "Autre"
+        ],
+        "type": "select",
+        "isMandatory": false
+      },
+      {
+        "id": 22,
+        "label": "Caractère utile ou non de la poursuite de l'antibiothérapie après évaluation diagnostique",
+        "answers": [
+          "Oui",
+          "Non",
+          "Inapplicable"
+        ],
+        "type": "select",
+        "isMandatory": false
+      },
+      {
+        "id": 23,
+        "label": "J2-J4 Choix des molécules approprié",
+        "answers": [
+          "Oui",
+          "Non",
+          "Inapplicable"
+        ],
+        "type": "select",
+        "isMandatory": false
+      },
+      {
+        "id": 24,
+        "label": "Durée prévue lors la réévaluation à J2-J4 appropriée",
+        "answers": [
+          "Oui",
+          "Non",
+          "Inapplicable"
+        ],
+        "type": "select",
+        "isMandatory": false
+      }
+    ]
+  },
+  {
+    "step": "ÉVALUATION COMPLÉMENTAIRE",
+    "questions": [
+      {
+        "id": 25,
+        "label": "Date de début d'antibiothérapie (JJ/MM/AAAA)",
+        "answers": [],
+        "type": "date",
+        "isMandatory": false
+      },
+      {
+        "id": 26,
+        "label": "Date de fin d'antibiothérapie (JJ/MM/AAAA)",
+        "answers": [],
+        "type": "date",
+        "isMandatory": false
+      },
+      {
+        "id": 27,
+        "label": "Durée calculée en jours",
+        "answers": [],
+        "type": "number",
+        "isMandatory": false
+      },
+      {
+        "id": 28,
+        "label": "Justification d'un traitement > 7 jours",
+        "answers": [
+          "Oui",
+          "Non",
+          "Inapplicable"
+        ],
+        "type": "select",
+        "isMandatory": false
+      }
+    ]
+  }
+]
