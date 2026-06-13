@@ -280,12 +280,11 @@ def _missing_mandatory(questions: list[dict],
     return missing
 
 
-def _parse_number(stored: str | None):
+def _parse_number(stored: str | None) -> float | None:
     if not stored:
         return None
     try:
-        f = float(stored)
-        return int(f) if f.is_integer() else f
+        return float(stored)
     except (TypeError, ValueError):
         return None
 
